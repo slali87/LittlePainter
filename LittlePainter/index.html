@@ -30,6 +30,13 @@
 <script src="webOSTVjs-1.2.10/webOSTV.js" charset="utf-8"></script>
 <script src="webOSTVjs-1.2.10/webOSTV-dev.js" charset="utf-8"></script>
 <script type="text/javascript">
+	window.addEventListener('load', function() {
+		document.addEventListener('keydown', function(e) {
+			if (e.keyCode === 461) { // webOS back button
+				webOS.platformBack();
+			}
+		});
+	});
 </script>
 
 <body>
