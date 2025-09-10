@@ -1,14 +1,8 @@
-<!--
-Copyright (c) 2024 LG Electronics Inc.
-
-SPDX-License-Identifier: Apache-2.0
--->
-
 <!DOCTYPE html>
 <html>
 
 <head>
-	<title>new app</title>
+	<title>Little Painter</title>
 	<style type="text/css">
 		body {
 			width: 100%;
@@ -27,7 +21,7 @@ SPDX-License-Identifier: Apache-2.0
 			display: table-cell;
 			vertical-align: middle;
 			text-align: center;
-			color: #FFFFFF;
+			color: #00ff40;
 		}
 
 	</style>
@@ -36,17 +30,6 @@ SPDX-License-Identifier: Apache-2.0
 <script src="webOSTVjs-1.2.10/webOSTV.js" charset="utf-8"></script>
 <script src="webOSTVjs-1.2.10/webOSTV-dev.js" charset="utf-8"></script>
 <script type="text/javascript">
-	//sample code for calling LS2 API
-	webOS.service.request("luna://com.palm.systemservice", {
-		method: "clock/getTime",
-		parameters: {},
-		onSuccess: function (args) {
-			console.log("UTC:", args.utc);
-		},
-		onFailure: function (args) {
-			console.log("Failed to getTime");
-		}
-	});
 </script>
 
 <body>
