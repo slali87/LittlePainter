@@ -4,4 +4,9 @@ window.addEventListener('load', function() {
 			webOS.platformBack();
 		}
 	});
+	
+	setTimeout(function() {
+		document.getElementById('splash').style.display = 'none';
+		document.getElementById('main').style.display = 'table';
+	}, 2000);
 });
