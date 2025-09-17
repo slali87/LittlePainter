@@ -10,13 +10,6 @@ div {
 	width: 100%;
 }
 
-h1 {
-	display: table-cell;
-	vertical-align: middle;
-	text-align: center;
-	color: #00ff40;
-}
-
 #splash img {
 	max-width: 100%;
 	max-height: 100%;
@@ -34,4 +27,9 @@ h1 {
 	position: absolute;
 	height: 100%;
 	width: 100%;
+}
+
+#canvas {
+	background-color: white;
+	cursor: crosshair;
 }
